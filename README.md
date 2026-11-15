@@ -1,19 +1,16 @@
-<img src="assets/hero.svg" width="100%" alt="Dyen Asif. Undergraduate researcher in trustworthy machine learning: uncertainty, calibration, and when to hand a case to a human. ICIC 2026 accepted, first author. 43% fewer unsafe auto-accepts in 12 of 12 configurations. Dean's List, Spring 2026.">
+<img src="assets/hero.svg" width="100%" alt="Dyen Asif. I build machine learning that knows when it is wrong, and hands the case to a person before it costs anyone. Shown with a live reliability diagram.">
 
-<a href="https://github.com/DyneStein/RiskAware-ActiveLearning"><img src="assets/card-riskaware.svg" width="49.4%" alt="Risk-aware escalation. Active learning for skin lesions that sends a case to a clinician when the model is unsure, or sure and possibly wrong. 24 experiments, 43% fewer unsafe auto-accepts, validated on 14,885 out-of-distribution images. Manuscript under peer review."></a>
-<a href="https://github.com/DyneStein/amr-active-learning"><img src="assets/card-amr.svg" width="49.4%" alt="Which isolates to test? Active learning for antimicrobial resistance prediction from MALDI-TOF spectra. 1,540 simulations across 4 hospitals. Accepted at ICIC 2026, first author."></a>
+<img src="assets/findings.svg" width="100%" alt="Figure 1, what the experiments found. Skin lesion classification: 43% fewer unsafe auto-accepts in 12 of 12 configurations (Holm p = 0.003) for 9.1% more labels; both signals catch 29.3% of high-risk cases against 12.6% for uncertainty alone; 83.3% out-of-distribution accuracy win rate on 14,885 ISIC-2019 images. Antimicrobial resistance (ICIC 2026): 400 tests recover 50 to 77% of the retraining gain; no acquisition rule beat random in 165 comparisons.">
 
-<a href="https://github.com/DyneStein/Casrion"><img src="assets/card-casrion.svg" width="49.4%" alt="Casrion. Select text in any app, press one key, and it lands in a timestamped Markdown file. 9 releases, Windows and macOS, no telemetry."></a>
-<a href="https://github.com/DyneStein/City-Lab-AI-Hackathon"><img src="assets/card-labwala.svg" width="49.4%" alt="LabWala. Lab reports explained in English, Urdu or Punjabi, by text or voice. It explains, it never diagnoses."></a>
+<a href="https://github.com/DyneStein/RiskAware-ActiveLearning"><img src="assets/ref-1.svg" width="100%" alt="[1] Risk-Aware Active Learning for Skin Lesions. L. Noor, M. D. Asif, et al. Manuscript under peer review. Second author of seven."></a>
+<a href="https://github.com/DyneStein/amr-active-learning"><img src="assets/ref-2.svg" width="100%" alt="[2] Cost and Safety of Labels for AMR Prediction. M. D. Asif, H. Mastoor, M. Shahbaz. Accepted at ICIC 2026. First author."></a>
+<a href="https://github.com/DyneStein/quranic-rag-hallucination-free"><img src="assets/ref-3.svg" width="100%" alt="[3] Hallucination-Free RAG for Quranic QA. Research assistant, owns the evaluation. In progress."></a>
 
-<img src="assets/experience.svg" width="100%" alt="Work and research: DenseFusion, applied AI engineer in geospatial ML. FAST-NUCES research assistant on Classical Arabic RAG. OpenDroneMap pull request #2078. Teaching assistant, Discrete Structures.">
+<img src="assets/training-log.svg" width="100%" alt="Figure 2, learning curve: began BS CS at FAST-NUCES in August 2024; AI intern at AI GenMat 2025; TA for Discrete Structures and Dean's List, Spring 2026; research assistant on Quranic RAG; ML intern then applied AI engineer at DenseFusion; ICIC 2026 accepted, first author.">
 
-<img src="assets/beyond.svg" width="100%" alt="Beyond the code: top 100 of 10,000 in the Agentic AI Bootcamp, head of operations at Wall of Hope, Build with AI in Kuala Lumpur, Komatsu scholarship.">
+<a href="https://github.com/DyneStein?tab=repositories"><img src="assets/triage.svg" width="100%" alt="Figure 3, things I built: Casrion (shipped), LabWala (shipped), AwaazSaathi (prototype), ISBGlyph and an x86 Assembly platformer (coursework)."></a>
 
-<img src="assets/also-built.svg" width="100%" alt="Also built: ISBGlyph, a four-level platformer in x86 Assembly, PBSVertex, AwaazSaathi, Valkry.">
+<a href="mailto:mdyenasif@gmail.com"><img src="assets/contact-email.svg" width="49.5%" alt="Email: mdyenasif@gmail.com"></a>
+<a href="https://www.linkedin.com/in/dynestein/"><img src="assets/contact-linkedin.svg" width="49.5%" alt="LinkedIn: in/dynestein"></a>
 
-<a href="https://www.linkedin.com/in/dynestein/"><img src="assets/btn-linkedin.svg" width="32.6%" alt="LinkedIn"></a>
-<a href="mailto:mdyenasif@gmail.com"><img src="assets/btn-email.svg" width="32.6%" alt="Email"></a>
-<a href="https://github.com/DyneStein/RiskAware-ActiveLearning"><img src="assets/btn-research.svg" width="32.6%" alt="Research code"></a>
-
-<img src="assets/footer.svg" width="100%" alt="">
+<img src="assets/colophon.svg" width="100%" alt="Uncertainty is information.">
