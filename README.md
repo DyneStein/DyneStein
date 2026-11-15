@@ -1,57 +1,19 @@
-# Muhammad Dyen Asif
+<img src="assets/hero.svg" width="100%" alt="Dyen Asif. Undergraduate researcher in trustworthy machine learning: uncertainty, calibration, and when to hand a case to a human. ICIC 2026 accepted, first author. 43% fewer unsafe auto-accepts in 12 of 12 configurations. Dean's List, Spring 2026.">
 
-Undergraduate researcher in trustworthy machine learning, computer vision and edge AI.
-BS Computer Science, FAST-NUCES Islamabad.
+<a href="https://github.com/DyneStein/RiskAware-ActiveLearning"><img src="assets/card-riskaware.svg" width="49.4%" alt="Risk-aware escalation. Active learning for skin lesions that sends a case to a clinician when the model is unsure, or sure and possibly wrong. 24 experiments, 43% fewer unsafe auto-accepts, validated on 14,885 out-of-distribution images. Manuscript under peer review."></a>
+<a href="https://github.com/DyneStein/amr-active-learning"><img src="assets/card-amr.svg" width="49.4%" alt="Which isolates to test? Active learning for antimicrobial resistance prediction from MALDI-TOF spectra. 1,540 simulations across 4 hospitals. Accepted at ICIC 2026, first author."></a>
 
-I work on the problem of models that are confidently wrong, and on the systems that have to
-survive that: uncertainty quantification, calibration, out-of-distribution behaviour, and
-human-in-the-loop escalation when a prediction should not be trusted.
+<a href="https://github.com/DyneStein/Casrion"><img src="assets/card-casrion.svg" width="49.4%" alt="Casrion. Select text in any app, press one key, and it lands in a timestamped Markdown file. 9 releases, Windows and macOS, no telemetry."></a>
+<a href="https://github.com/DyneStein/City-Lab-AI-Hackathon"><img src="assets/card-labwala.svg" width="49.4%" alt="LabWala. Lab reports explained in English, Urdu or Punjabi, by text or voice. It explains, it never diagnoses."></a>
 
-## Research
+<img src="assets/experience.svg" width="100%" alt="Work and research: DenseFusion, applied AI engineer in geospatial ML. FAST-NUCES research assistant on Classical Arabic RAG. OpenDroneMap pull request #2078. Teaching assistant, Discrete Structures.">
 
-**Risk-Aware Active Learning for Skin Lesion Classification** · *manuscript under peer review, 2026*
-L. Noor, **M. D. Asif**, H. Ramzan, A. Atiq, M. A. Saeed, A. Jamil, A. Din
+<img src="assets/beyond.svg" width="100%" alt="Beyond the code: top 100 of 10,000 in the Agentic AI Bootcamp, head of operations at Wall of Hope, Build with AI in Kuala Lumpur, Komatsu scholarship.">
 
-A dual-metric human-in-the-loop escalation policy for dermoscopy: a case is routed to a clinician
-when either model uncertainty or a dedicated clinical-risk head crosses a per-round calibrated
-threshold. This targets the failure standard active learning cannot see, where a model is
-confidently wrong about a melanoma and auto-accepts it. We prove the escalation set is a
-superset of the uncertainty-only set, so unsafe auto-acceptance cannot increase.
+<img src="assets/also-built.svg" width="100%" alt="Also built: ISBGlyph, a four-level platformer in x86 Assembly, PBSVertex, AwaazSaathi, Valkry.">
 
-Across 24 experiments on HAM10000: **43% fewer unsafe auto-accepts in 12 of 12 matched
-configurations**, at 9.1% more oracle labels (Holm-corrected p = 0.003), with no significant change in F1-macro
-(p = 0.305). Validated out-of-distribution on 14,885 ISIC-2019 images with HAM10000
-duplicates removed: 83.3% accuracy win rate, 75.0% melanoma-safety win rate.
-→ [`RiskAware-ActiveLearning`](https://github.com/DyneStein/RiskAware-ActiveLearning)
+<a href="https://www.linkedin.com/in/dynestein/"><img src="assets/btn-linkedin.svg" width="32.6%" alt="LinkedIn"></a>
+<a href="mailto:mdyenasif@gmail.com"><img src="assets/btn-email.svg" width="32.6%" alt="Email"></a>
+<a href="https://github.com/DyneStein/RiskAware-ActiveLearning"><img src="assets/btn-research.svg" width="32.6%" alt="Research code"></a>
 
-**Hallucination-Free Retrieval-Augmented Generation** · *undergraduate research assistant, FAST-NUCES*
-
-An agentic RAG question-answering system for Classical Arabic: GATE Arabic embeddings fine-tuned
-with Matryoshka loss, an HNSW index over 12,472 provenance-tagged passages, and a bounded
-retrieve → sufficiency-check → rewrite loop with per-step citation validation. I build the
-evaluation framework, including a knowledge-graph guardrail that extracts subject-relation-object
-triples from source and answer to reject unsupported claims.
-
-## Selected work
-
-| | |
-|---|---|
-| [**ISBGlyph**](https://github.com/DyneStein/ISBGlyph) | Smart-city simulation of Islamabad in C++/SFML with every data structure written from scratch — adjacency-list graphs with Dijkstra routing, n-ary trees, heaps, open-addressing hash tables. Zero STL. |
-| [**PBSVertex**](https://github.com/DyneStein/PBS) | Pakistan's Consumer Price Index across 17 cities modelled as a price-similarity graph, using cosine similarity and centrality analysis to identify economic hubs. [Live](https://pbsvertex.netlify.app/) |
-| [**Super Mario (Inspired)**](https://github.com/DyneStein/SuperMario) | A playable four-level platformer in pure x86 Assembly: hand-rolled memory management, stack-based collision detection, custom real-time sound manager. No engine, no standard library. |
-
-Production work at **DenseFusion** (geospatial ML platforms, YOLO11n on NVIDIA Jetson, offline-first
-agricultural advisory systems) is under NDA. One deployment is publicly viewable at
-[serena.com.pk/green](https://serena.com.pk/green/).
-
-## Technical
-
-**Languages** Python · C++ · Java · JavaScript/TypeScript · SQL · x86 Assembly
-**ML** PyTorch · scikit-learn · Ultralytics YOLO · active learning · uncertainty quantification · calibration · OOD detection · Grad-CAM++ / Score-CAM · RAG · HNSW retrieval
-**Vision & geospatial** Rasterio · GDAL · PROJ · QGIS · GeoPandas · Cloud-Optimized GeoTIFF · PostGIS · TiTiler
-**Edge** NVIDIA Jetson Nano / Orin Nano · MAVLink telemetry · on-board inference under power and thermal constraints
-**Systems** FastAPI · Next.js · NestJS · PostgreSQL · Redis · RabbitMQ · MinIO · Docker · Nginx · Linux
-
-## Contact
-
-[mdyenasif@gmail.com](mailto:mdyenasif@gmail.com) · [LinkedIn](https://www.linkedin.com/in/dynestein/) · Islamabad, Pakistan
+<img src="assets/footer.svg" width="100%" alt="">
