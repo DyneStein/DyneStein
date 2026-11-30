@@ -196,7 +196,7 @@ def _ribbon(W_, base, amp, lam, thick, phase, rise):
 def hero():
     H = 640
     s = SVG(W, H, "Dyen Asif. Trustworthy machine learning: models that know when they are wrong. "
-                  "Two papers accepted at ICIC 2026, one under review. Dean's List, Spring 2026. Islamabad.")
+                  "Two papers accepted at ICIC 2026, one under review, one preprint. Dean's List, Spring 2026. Islamabad.")
     s.defs.append('<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070506"/>'
                   '<stop offset=".6" stop-color="#140c0a"/><stop offset="1" stop-color="#1c100b"/></linearGradient>')
     s.add(f'<rect width="{W}" height="{H}" fill="url(#sky)"/>')
@@ -263,7 +263,7 @@ def hero():
     s.text(50, 574, "I build machine learning that knows when it is wrong,", "sans", 20, C["ink2"])
     s.text(50, 602, "and hands the case to a person before it costs anyone.", "sans", 20, C["ink2"])
     pill(s, W - 48, 476, "2 papers accepted · icic 2026", True)
-    pill(s, W - 48, 518, "1 under peer review", False)
+    pill(s, W - 48, 518, "1 under review · 1 preprint", False)
     pill(s, W - 48, 560, "dean's list · spring 2026", False)
     s.save("hero.svg")
 
@@ -296,13 +296,19 @@ def findings():
          [("q", .62, "baseline 0.62%", "below"), ("p", 5.57, "5.57%", None)], "9x the baseline"),
         ("Out-of-distribution win rate", "14,885 ISIC-2019 images",
          [("q", 75.0, "melanoma safety 75%", "below"), ("p", 83.3, "accuracy 83.3%", None)], "12 matched pairs"),
+        ("g", "llm unlearning and model merging", "preprint, first author"),
+        ("Forgotten answers back after one merge", "TOFU, five released 1B checkpoints", [("r", (13, 60), "13 to 60%", None)],
+         "no data, no training"),
+        ("Removed cyber knowledge restored", "WMDP-cyber, RMU, Llama-3.2-3B", [("r", (74, 92), "74 to 92%", None)],
+         "MMLU kept"),
     ]
     rh, gh = 64, 56
     top = 112
     H = top + 8 + sum(gh if r[0] == "g" else rh for r in rows) + 76
     s = SVG(W, H, "Fig. 1, what the experiments found. AMR (ICIC 2026): 400 tests recover 50 to 77% of the gain. "
                   "Qur'anic QA (ICIC 2026): Recall@10 0.159 against a ceiling of 0.798; answerability AUC 0.634. "
-                  "Skin lesions: 43% fewer unsafe auto-accepts in 12 of 12 configurations.")
+                  "Skin lesions: 43% fewer unsafe auto-accepts in 12 of 12 configurations. "
+                  "LLM unlearning (preprint): one merge restores 74 to 92% of the removed cyber knowledge.")
     sheet(s)
     caption(s, 40, 58, "Fig. 1", "what the experiments found", "every number is from a paper")
     ax0, ax1 = 420, 880
@@ -369,7 +375,7 @@ def findings():
 
 
 # ------------------------------------------------------------------ papers, as a reference list
-def ref(fname, n, title, authors, line, status, filled, role):
+def ref(fname, n, title, authors, line, status, filled, role, cta="read the code  →"):
     H = 230
     s = SVG(W, H, f"[{n}] {title}. {''.join(authors)}. {line} Status: {status}.")
     sheet(s, grid=False)
@@ -383,7 +389,7 @@ def ref(fname, n, title, authors, line, status, filled, role):
         s.text(142, 156 + k * 26, ln, "sans", 17, C["ink2"])
     pill(s, W - 40, 52, status, filled)
     s.text(W - 40, 114, role, "mono", 13, C["ink3"], anchor="end")
-    s.text(W - 40, 194, "read the code  →", "mono", 13.5, C["ink2"], anchor="end")
+    s.text(W - 40, 194, cta, "mono", 13.5, C["ink2"], anchor="end")
     s.save(fname)
 
 
@@ -531,6 +537,10 @@ if __name__ == "__main__":
         ["L. Noor, ", "M. D. Asif", ", H. Ramzan, A. Atiq, M. A. Saeed, A. Jamil, A. Din"],
         "A clinician gets the case when the model is unsure, or when a separate risk head says it may be a missed melanoma.",
         "under peer review", False, "second author of seven")
+    ref("ref-4.svg", 4, "Model Merging Brings Back Knowledge Removed by LLM Unlearning",
+        ["M. D. Asif", ", E. Aslam, H. Mastoor, M. Shahbaz"],
+        "One ordinary weight-averaging merge undoes 74 to 92% of what RMU removed on WMDP-cyber. Unlearning should be tested against merging.",
+        "preprint · zenodo", False, "first author", "read the preprint  →")
     training_log()
     triage()
     contact("contact-email.svg", "email", "mdyenasif@gmail.com")
